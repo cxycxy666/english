@@ -1,0 +1,19 @@
+# Build outputs
+bin/
+dist/
+*.exe
+
+# Runtime state
+progress.json
+daily-plans.json
+mistakes.json
+
+# Local editor files
+.idea/
+.vscode/
+*.swp
+*.tmp
+
+# OS files
+Thumbs.db
+.DS_Store

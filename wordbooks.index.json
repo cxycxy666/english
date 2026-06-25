@@ -1,0 +1,79 @@
+[
+  {
+    "id": "default",
+    "name": "默认词库",
+    "path": "wordbook.json",
+    "description": "当前已有本地词库",
+    "enabled": true
+  },
+  {
+    "id": "popular",
+    "name": "热门单词",
+    "path": "wordbooks/popular.json",
+    "description": "热门常用英语词汇",
+    "enabled": true
+  },
+  {
+    "id": "cet4",
+    "name": "四级必考词",
+    "path": "wordbooks/cet4.json",
+    "description": "大学英语四级核心词汇，3320 条，含音标",
+    "enabled": true
+  },
+  {
+    "id": "kylebing_junior",
+    "name": "KyleBing 初中",
+    "path": "wordbooks/kylebing-junior.json",
+    "description": "导入自 KyleBing/english-vocabulary：初中词库",
+    "enabled": true
+  },
+  {
+    "id": "kylebing_senior",
+    "name": "KyleBing 高中",
+    "path": "wordbooks/kylebing-senior.json",
+    "description": "导入自 KyleBing/english-vocabulary：高中词库",
+    "enabled": true
+  },
+  {
+    "id": "kylebing_cet4",
+    "name": "KyleBing CET4",
+    "path": "wordbooks/kylebing-cet4.json",
+    "description": "导入自 KyleBing/english-vocabulary：四级词库",
+    "enabled": true
+  },
+  {
+    "id": "kylebing_cet6",
+    "name": "KyleBing CET6",
+    "path": "wordbooks/kylebing-cet6.json",
+    "description": "导入自 KyleBing/english-vocabulary：六级词库",
+    "enabled": true
+  },
+  {
+    "id": "kylebing_kaoyan",
+    "name": "KyleBing 考研",
+    "path": "wordbooks/kylebing-kaoyan.json",
+    "description": "导入自 KyleBing/english-vocabulary：考研词库",
+    "enabled": true
+  },
+  {
+    "id": "kylebing_toefl",
+    "name": "KyleBing TOEFL",
+    "path": "wordbooks/kylebing-toefl.json",
+    "description": "导入自 KyleBing/english-vocabulary：托福词库",
+    "enabled": true
+  },
+  {
+    "id": "kylebing_sat",
+    "name": "KyleBing SAT",
+    "path": "wordbooks/kylebing-sat.json",
+    "description": "导入自 KyleBing/english-vocabulary：SAT 词库",
+    "enabled": true
+  },
+  {
+    "id": "custom",
+    "name": "自定义词库",
+    "path": "wordbooks/custom.json",
+    "description": "用户自定义词汇",
+    "enabled": true
+  }
+]
